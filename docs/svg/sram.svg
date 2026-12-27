@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 436" width="890" height="436" role="img" font-family="system-ui, 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif">
+<title>内部 SRAM</title>
+<rect width="890" height="436" rx="8" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="16" fill="#1f2328" text-anchor="start" font-weight="600">内部 SRAM</text>
+<rect x="20" y="45" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="38.0" y="56.0" font-size="12" fill="#59636e" text-anchor="start">待機時</text>
+<rect x="97" y="45" width="12" height="12" rx="3" fill="#9ec5f4"/>
+<text x="115.0" y="56.0" font-size="12" fill="#59636e" text-anchor="start">合成中に増える分（右の数字はピーク）</text>
+<line x1="250.0" y1="78" x2="250.0" y2="404" stroke="#e4e7eb"/>
+<text x="250.0" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">0</text>
+<line x1="331.7" y1="78" x2="331.7" y2="404" stroke="#e4e7eb"/>
+<text x="331.7" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">50</text>
+<line x1="413.3" y1="78" x2="413.3" y2="404" stroke="#e4e7eb"/>
+<text x="413.3" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">100</text>
+<line x1="495.0" y1="78" x2="495.0" y2="404" stroke="#e4e7eb"/>
+<text x="495.0" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">150</text>
+<line x1="576.7" y1="78" x2="576.7" y2="404" stroke="#e4e7eb"/>
+<text x="576.7" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">200</text>
+<line x1="658.3" y1="78" x2="658.3" y2="404" stroke="#e4e7eb"/>
+<text x="658.3" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">250</text>
+<line x1="740.0" y1="78" x2="740.0" y2="404" stroke="#e4e7eb"/>
+<text x="740.0" y="422.0" font-size="11" fill="#59636e" text-anchor="middle">300</text>
+<text x="764.0" y="422.0" font-size="11" fill="#59636e" text-anchor="start">KB</text>
+<text x="240.0" y="99.0" font-size="13" fill="#1f2328" text-anchor="end">sanoTTS-jp@ayutaz</text>
+<rect x="250" y="84" width="7.4" height="20" rx="3" fill="#2a78d6"/>
+<text x="265.6" y="99.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">4.6 KB</text>
+<text x="240.0" y="131.0" font-size="13" fill="#1f2328" text-anchor="end">nonkiTTS@kabayan</text>
+<rect x="250" y="116" width="19.8" height="20" rx="3" fill="#2a78d6"/>
+<rect x="271.8" y="116" width="77.4" height="20" rx="3" fill="#9ec5f4"/>
+<text x="357.1" y="131.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">60.7 KB</text>
+<text x="240.0" y="163.0" font-size="13" fill="#1f2328" text-anchor="end">chibi-tts@nnn112358</text>
+<rect x="250" y="148" width="96.7" height="20" rx="3" fill="#2a78d6"/>
+<rect x="348.7" y="148" width="2.4" height="20" rx="3" fill="#9ec5f4"/>
+<text x="359.1" y="163.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">61.9 KB</text>
+<text x="240.0" y="195.0" font-size="13" fill="#1f2328" text-anchor="end">chibi-tts-esp32@Corvelis</text>
+<rect x="250" y="180" width="461.6" height="20" rx="3" fill="#2a78d6"/>
+<text x="719.6" y="195.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">282.6 KB</text>
+<text x="240.0" y="227.0" font-size="13" fill="#1f2328" text-anchor="end">Koyori-TTS-Nano@yossy79</text>
+<rect x="250" y="212" width="42.2" height="20" rx="3" fill="#2a78d6"/>
+<rect x="294.2" y="212" width="92.9" height="20" rx="3" fill="#9ec5f4"/>
+<text x="395.1" y="227.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">83.9 KB</text>
+<text x="240.0" y="259.0" font-size="13" fill="#1f2328" text-anchor="end">Koyori-TTS-Nano@kyoro</text>
+<rect x="250" y="244" width="42.2" height="20" rx="3" fill="#2a78d6"/>
+<rect x="294.2" y="244" width="139.3" height="20" rx="3" fill="#9ec5f4"/>
+<text x="441.5" y="259.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">112.3 KB</text>
+<text x="240.0" y="291.0" font-size="13" fill="#1f2328" text-anchor="end">mame-tts-esp32@kyoro</text>
+<rect x="250" y="276" width="3.4" height="20" rx="3" fill="#2a78d6"/>
+<rect x="255.4" y="276" width="164.1" height="20" rx="3" fill="#9ec5f4"/>
+<text x="427.5" y="291.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">103.8 KB</text>
+<text x="240.0" y="323.0" font-size="13" fill="#1f2328" text-anchor="end">mame-tts@shunmoridev</text>
+<rect x="250" y="308" width="3.4" height="20" rx="3" fill="#2a78d6"/>
+<rect x="255.4" y="308" width="186.2" height="20" rx="3" fill="#9ec5f4"/>
+<text x="449.6" y="323.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">117.3 KB</text>
+<text x="240.0" y="355.0" font-size="13" fill="#1f2328" text-anchor="end">kome-tts@satoru-net</text>
+<rect x="250" y="340" width="9.1" height="20" rx="3" fill="#2a78d6"/>
+<rect x="261.1" y="340" width="127.0" height="20" rx="3" fill="#9ec5f4"/>
+<text x="396.2" y="355.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">84.6 KB</text>
+<text x="240.0" y="387.0" font-size="13" fill="#1f2328" text-anchor="end">kome-tts-esp32@kyoro</text>
+<rect x="250" y="372" width="2.2" height="20" rx="3" fill="#2a78d6"/>
+<rect x="254.2" y="372" width="151.9" height="20" rx="3" fill="#9ec5f4"/>
+<text x="414.0" y="387.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">95.5 KB</text>
+</svg>

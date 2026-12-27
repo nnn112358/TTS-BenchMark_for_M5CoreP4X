@@ -1,0 +1,51 @@
+============================================================================================================================
+  M5Stack CoreP4X (ESP32-P4 rev v3.2, 400 MHz x2, 16MB Flash, 32MB HEX PSRAM, IP101GRI Ethernet)
+  Mode: SILENT (play=0), 10-Repo / 30-Config Comparison (yamato/mio speakers separated) | LAN http://CoreP4X-IP/
+============================================================================================================================
+
+[Boot / Resident Memory (Idle, with Ethernet + HTTP server running)]
+  Main FW: IP=CoreP4X-IP | free_int=139667 B (136.4 KB) | largest_int=131072 B (128.0 KB) | free_psram=11.74 MB | default_vol=80/255
+  Engine          Loaded  Load(ms)  Flash(KB)  PSRAM(KB)  SRAM(KB)
+  sano                 1     846.5     1878.1     3575.0       0.0
+  nonki                1     338.6     2353.5     1225.7       0.0
+  chibi                1    2913.2     8736.5    10677.3      58.7
+  corvelis             1    3938.5     9799.3    20628.3     227.6
+  koyori               1     171.4      572.0      633.6       0.0
+  koyori_kyoro         1     171.4      572.0      633.6       0.0
+  mame                 1     287.1      481.9      562.7       0.0
+  mame_shunmori        1     287.1      481.9      562.7       0.0
+  kome                 1     251.2      106.2     1266.7       4.5
+  kome_kyoro           1       1.2      353.0      358.6       0.0
+
+[6-Sentence Aggregate Inference & Peak Working Memory (100% Silent)]
+  Config (TTS名@作者名)                             Spk          SR Audio(s)  G2P(ms)   Syn(ms)   Tot(ms) TTFA(ms)    RTF    xRT  wSRAM(KB)  wPSRAM(KB)
+  sanoTTS-jp (W8A8+PIE tsukuyomi)@ayutaz        tsukuyomi 22050    12.69     88.0    4146.1    4234.4    158.1  0.334  3.00x        0.1       325.0
+  sanoTTS-jp (W8A8 scalar tsukuyomi)@ayutaz     tsukuyomi 22050    12.69     87.7   17548.0   17636.1    685.2  1.390  0.72x        0.4       325.0
+  nonkiTTS (W8A8+PIE female2)@kabayan           female2   22050    20.49     98.6    8959.5    9059.2    317.5  0.442  2.26x       48.6       837.0
+  nonkiTTS (W8A8 scalar female2)@kabayan        female2   22050    20.49     99.3   41971.7   42072.1   1295.5  2.053  0.49x       48.3       837.0
+  chibi-tts (Q4 FAST+ECO yamato)@nnn112358      yamato    24000    15.38    977.9    4274.9    5256.4    808.6  0.342  2.93x        3.4      1312.0
+  chibi-tts (Q4 FAST+ECO mio)@nnn112358         mio       24000    16.99    982.6    4613.4    5599.5    857.1  0.330  3.03x        2.7      1349.7
+  chibi-tts (Q4 FAST+SRAM yamato)@nnn112358     yamato    24000    15.38    974.7    4259.5    5260.7    805.5  0.342  2.92x      125.3      1253.4
+  chibi-tts (Q4 FAST+SRAM mio)@nnn112358        mio       24000    16.99    977.7    4609.4    5613.3    855.6  0.330  3.03x      117.3      1299.1
+  chibi-tts (Q4 NORMAL+SRAM yamato)@nnn112358   yamato    24000    15.38   1076.4    8337.3    9440.2   1425.8  0.614  1.63x      125.3      1567.8
+  chibi-tts (Q4 NORMAL+SRAM mio)@nnn112358      mio       24000    16.99   1080.4    9073.2   10179.8   1549.2  0.599  1.67x      117.6      1618.4
+  chibi-tts-esp32 (Distill ailog)@Corvelis      ailog     24000    18.60    538.5    1002.9    1541.3    256.9  0.083 12.07x        0.0         0.0
+  chibi-tts-esp32 (Fast ailog)@Corvelis         ailog     24000    18.60    966.7    3749.0    4715.7    785.9  0.254  3.94x        0.2         0.0
+  chibi-tts-esp32 (Full ailog)@Corvelis         ailog     24000    18.60    966.5    6433.5    7400.0   1233.3  0.398  2.51x        0.4         0.0
+  Koyori-TTS-Nano (W8A8+PIE koyori)@yossy79     koyori    24000    16.83     86.2    4407.1    4493.5     29.9  0.267  3.75x       58.1       192.0
+  Koyori-TTS-Nano (v2.0.3 FPU koyori)@yossy79   koyori    24000    16.85     86.4    4867.7    4954.3     56.9  0.294  3.40x       58.1       192.0
+  Koyori-TTS-Nano (Fixed INT koyori)@kyoro      koyori    24000    16.85     86.1    1860.0    1946.3     55.6  0.116  8.66x       86.5       128.0
+  Koyori-TTS-Nano (v2.0.0 FPU koyori)@kyoro     koyori    24000    16.85     86.3    4841.9    4928.4     56.8  0.292  3.42x       82.1       128.0
+  mame-tts-esp32 (Q4/Q2+PIE yamato)@kyoro       yamato    24000    14.82    290.9    4870.1    5270.8    138.8  0.356  2.81x      124.3       312.5
+  mame-tts-esp32 (Q4/Q2+PIE mio)@kyoro          mio       24000    16.89    290.5    5335.3    5738.4    136.5  0.340  2.94x      101.7       311.3
+  mame-tts (Scalar ref yamato)@shunmoridev      yamato    24000    14.82   1914.2   31259.8   33289.9   1229.1  2.247  0.45x      124.3       311.3
+  mame-tts (Scalar ref mio)@shunmoridev         mio       24000    16.89   1912.0   34933.8   36964.5   1226.2  2.188  0.46x      115.2       324.8
+  kome-tts 59KB (Q8+PIE 2c)@satoru-net          kome      24000    17.33    297.7    3094.8    3412.7    568.8  0.197  5.08x       79.0      1372.0
+  kome-tts 59KB (FP32)@satoru-net               kome      24000    17.33    297.3   13508.9   13827.1   2304.5  0.798  1.25x       79.0      1372.0
+  kome-tts 30KB (Q8+PIE 2c)@satoru-net          kome      24000    17.66    297.2    2687.1    3004.8    500.8  0.170  5.88x       79.0      1383.0
+  kome-tts 30KB (FP32)@satoru-net               kome      24000    17.67    297.2    7068.2    7386.1   1231.0  0.418  2.39x       79.0      1383.0
+  kome-tts 16KB (Q8+PIE 2c)@satoru-net          kome      24000    18.09    297.2    2469.7    2788.1    464.7  0.154  6.49x       79.0      1397.0
+  kome-tts 16KB (FP32)@satoru-net               kome      24000    18.07    297.5    4444.2    4762.5    793.8  0.264  3.79x       79.0      1397.0
+  kome-tts-esp32 59KB (PIE)@kyoro               kome      24000    16.81    291.2    5421.8    5747.9    129.3  0.342  2.92x       94.2       313.3
+  kome-tts-esp32 30KB (PIE)@kyoro               kome      24000    17.14    291.1    4511.1    4829.6    101.0  0.282  3.55x      100.9       207.1
+  kome-tts-esp32 16KB (PIE)@kyoro               kome      24000    17.57    291.1    4032.5    4346.4     82.6  0.247  4.04x       96.4       257.2

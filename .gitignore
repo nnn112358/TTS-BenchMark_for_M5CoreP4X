@@ -1,0 +1,18 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.bin
+*.wav
+__pycache__/
+.pytest_cache/
+
+# Models prepared from the upstream repository
+/corvelis_bench/work/
+# Article kept on Qiita, and the charts only it uses
+/docs/qiita_article.md
+/docs/image/corep4x_tts_m*.png
+/docs/image/corep4x_tts_speed*.png
+# Contain generated voices, whose terms restrict redistribution
+/docs/video/
+/docs/*architecture*.html

@@ -1,0 +1,121 @@
+kome-tts-esp32
+Copyright 2026 Kyosuke Inoue
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This is an unofficial port of the stand-alone edition of kome-tts to C++ for the
+ESP32-S3 and ESP32-P4. It is not made, endorsed or supported by the authors of
+kome-tts, mame-tts, chibi-tts or any other project named below. Thank you to all of them.
+
+The notices of kome-tts and mame-tts are repeated in full, unchanged, in
+LICENSES/kome-tts-NOTICE.txt and LICENSES/mame-tts-NOTICE.txt. Some parts of them
+concern files that are not used here.
+
+----------------------------------------------------------------------
+kome-tts
+https://github.com/satoru-net/kome-tts
+By satorunet. Apache License 2.0
+(its LICENSE names "Copyright 2026 Sakasegawa", the notice of chibi-tts)
+
+Ported from commit 69fe82de1f8bbc23db186588e25ec52c576cafe0.
+
+- models/kome.bin, kome-30k.bin and kome-min.bin are its three voice models
+  (voice/kome-voice.bin, voice/micro/voice-30kb.lzma and voice-16kb.lzma, unpacked).
+  No byte of the models is changed.
+- src/internal/ is rewritten in C++ from standalone/index.js and standalone/wasm, with
+  these changes: activations are rounded to 16 bit integers, matrix products use the
+  vector instructions of the chips, text and sound are processed in small pieces, and
+  the volume is held by a fixed factor and a limiter instead of a gain for each sentence.
+- tests/fixtures/ are results computed by kome-tts.
+
+According to its NOTICE, the voice models were trained to imitate the voice mio of
+chibi-tts, in the form of the voice model of mame-tts.
+
+----------------------------------------------------------------------
+mame-tts
+https://github.com/shunmoridev/mame-tts
+Copyright 2026 shunmoridev
+Apache License 2.0
+
+- models/mame-yomi.bin is its file of the same name, unchanged. It finds readings and
+  accents. (kome-tts includes it, compressed without loss.)
+- src/internal/yomi.cpp is rewritten in C++ from its src/mame-yomi.js.
+- The structure of the voice models and the code to run them come from its
+  src/chibi-tts-looped-cnn.js, by way of kome-tts and of mame-tts-esp32.
+
+----------------------------------------------------------------------
+mame-tts-esp32
+https://github.com/kyoro/mame-tts-esp32
+Copyright 2026 Kyosuke Inoue
+Apache License 2.0
+
+The kernels, the streaming network, the vocoder, the player, the board support and the
+examples began as copies of this port of mame-tts.
+
+----------------------------------------------------------------------
+chibi-tts
+https://github.com/simulacra-inc/chibi-tts
+Copyright 2026 Sakasegawa
+Apache License 2.0 (LICENSES/chibi-tts.txt)
+
+The teacher of the voice models, and the origin of the signal processing, the input
+format of phonemes and pitch, and the devoicing rules. No weights of chibi-tts are
+included. The voice name mio comes from chibi-tts.
+
+According to its README, chibi-tts was trained on synthetic speech from Irodori-TTS
+v4.1-Small and Semantic-DACVAE-Japanese-32dim (Aratako, MIT). No code or weights of
+these are included.
+
+----------------------------------------------------------------------
+chibi-yomi
+https://github.com/simulacra-inc/chibi-yomi
+Distributed by simulacra-inc
+Apache License 2.0 (same text as LICENSE)
+
+models/words.bin holds the English words and their readings in words.tsv of chibi-yomi,
+as included in kome-tts (standalone/words.lzma). CHANGED: only the encoding is new, a
+compact format made by tools/pack_words.py. No word or reading is added, removed or
+altered; tools/check_models.py checks this. No code or weights of chibi-yomi are included.
+
+----------------------------------------------------------------------
+tiny-voca
+https://github.com/n4ze3m/tiny-voca
+Author: Muhammed Nazeem (n4ze3m)
+Apache License 2.0 (same text as LICENSE)
+
+The English TTS that chibi-tts started from. The source-filter synthesis and the
+layout of the voice parameters came from tiny-voca through chibi-tts, mame-tts and
+kome-tts. No weights or data of tiny-voca are used.
+
+----------------------------------------------------------------------
+Haqumei
+https://github.com/o24s/haqumei
+Apache License 2.0 (its dictionaries naist-jdic, UniDic and Open JTalk: BSD-3-Clause)
+
+Labelled the readings and accents that models/mame-yomi.bin was trained on. No code
+or dictionary of Haqumei is included.
+
+----------------------------------------------------------------------
+IPA dictionary (mecab-ipadic)
+https://github.com/taku910/mecab/tree/master/mecab-ipadic
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology.
+All Rights Reserved. (LICENSES/ipadic.txt)
+
+Supplied part of the candidate readings of characters in models/mame-yomi.bin.
+
+----------------------------------------------------------------------
+Unicode Character Database
+https://www.unicode.org/ucd/
+Copyright (c) Unicode, Inc. (LICENSES/unicode.txt)
+
+src/internal/unicode_data.inc is generated from character properties and
+normalization data of Unicode.
+
+----------------------------------------------------------------------
+Espressif es8311 driver
+https://github.com/espressif/esp-bsp
+Copyright Espressif Systems (Shanghai) CO LTD
+Apache License 2.0
+
+The codec settings in src/KomeTTS_Boards.h and examples/esp_idf/common/board_audio/
+follow the register values of this driver. Its code is not included.
