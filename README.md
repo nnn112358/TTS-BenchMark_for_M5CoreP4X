@@ -26,6 +26,7 @@ Flash はモデルと辞書の大きさで、プログラムは含みません�
 ## 資料
 
 - [docs/REPORT.md](docs/REPORT.md): 全 30 構成の結果とグラフ
+- [docs/architecture](docs/architecture/README.md): 作りの違いの比較と、TTS ごとの図と処理の流れ
 - [docs/STFT_REPORT.md](docs/STFT_REPORT.md): 量子化や SIMD の前後での音の違い
 
 ![6 つの TTS の作り](docs/image/corep4x_tts_architecture.png)
